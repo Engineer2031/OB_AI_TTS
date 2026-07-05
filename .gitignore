@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+
+# Build
+build/
+dist/
+*.spec
+
+# Output
+output/
+
+# Temporary
+temp/
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+piper/voices/*.onnx
+piper/voices/*.onnx.json
